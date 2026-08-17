@@ -31,7 +31,7 @@ function Projects() {
       <ul>
         {projects.map((project, index) => (
           <li key={index} onClick={() => window.open(project.url, '_blank')}>
-            <div className="title" style={{ fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <div className="title" style={{ fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', justifyContent: 'flex-start', flexWrap: 'wrap' }}>
               {project.logo && <img src={project.logo} alt={project.name} style={logoStyle} />}
               <span className="main">
                 <span style={{ fontWeight: 400, color: '#fafafa' }}>{project.name}</span>

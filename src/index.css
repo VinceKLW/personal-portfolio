@@ -36,7 +36,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  text-align: center;
+  text-align: left;
 }
 
 a {
@@ -124,6 +124,15 @@ li:hover .title .main {
 
 li:hover .title .desc {
   display: inline;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 @keyframes glitchText {

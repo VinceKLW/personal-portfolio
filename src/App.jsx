@@ -1,6 +1,5 @@
 import './index.css'
 import Header from './components/Header/Header'
-import About from './components/About/About'
 import Experience from './components/Experience/Experience'
 import Projects from './components/Projects/Projects'
 import Contributions from './components/Contributions/Contributions'
@@ -18,7 +17,6 @@ function App() {
         transition={{ duration: 0.8, ease: 'easeOut' }}
       >
         <Header />
-        <About />
         <Experience />
         <Projects />
         <Contributions />

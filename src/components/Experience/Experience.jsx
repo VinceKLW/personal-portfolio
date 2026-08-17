@@ -1,14 +1,14 @@
 const experiences = [
   {
-    role: 'Software Engineer Intern',
+    role: 'Software Engineer',
     company: 'Shopify',
-    date: 'S26',
+    date: 'S26 · F26',
     logo: '/shopify.png',
     description: 'pricing & agentic payments',
     url: 'https://www.shopify.com/'
   },
   {
-    role: 'IT Architect Intern',
+    role: 'IT Architect',
     company: 'Fidelity Investments',
     date: 'S25',
     logo: '/fidelity.webp',
@@ -16,7 +16,7 @@ const experiences = [
     url: 'https://www.fidelity.ca/en/'
   },
   {
-    role: 'Data Engineer Intern',
+    role: 'Data Engineer',
     company: 'Fidelity Investments',
     date: 'W25',
     logo: '/fidelity.webp',
@@ -37,11 +37,11 @@ function Experience() {
 
   return (
     <section>
-      <h3>experience:</h3>
+      <h3>work:</h3>
       <ul>
         {experiences.map((exp, index) => (
           <li key={index} onClick={() => exp.url && window.open(exp.url, '_blank')}>
-            <div className="title" style={{ fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <div className="title" style={{ fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', justifyContent: 'flex-start', flexWrap: 'wrap' }}>
               <img src={exp.logo} alt={exp.company} style={logoStyle} />
               <span className="main">
                 {exp.role} <span style={{ color: '#71717a' }}>@</span>{' '}
