@@ -38,9 +38,9 @@ function Footer() {
 
   return (
     <footer style={{
-      marginTop: '2rem',
+      marginTop: '0.75rem',
       borderTop: '1px solid rgba(255, 255, 255, 0.1)',
-      paddingTop: '2rem',
+      paddingTop: '1rem',
     }}>
       <div style={{
         display: 'flex',

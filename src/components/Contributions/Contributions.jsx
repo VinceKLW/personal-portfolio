@@ -34,7 +34,7 @@ function Contributions() {
   }, [])
 
   return (
-    <section style={{ marginTop: '2rem' }}>
+    <section style={{ marginTop: '2rem', marginBottom: 0 }}>
       <h3>contributions:</h3>
       <div ref={scrollRef} className="no-scrollbar" style={{
         display: 'flex',
