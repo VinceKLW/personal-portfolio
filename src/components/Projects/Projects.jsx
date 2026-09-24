@@ -9,7 +9,6 @@ const projects = [
   {
     name: 'volt!',
     description: 'ai-powered file system',
-    url: 'https://v0lt.ca',
     hover: 'enable talking to your documents',
     logo: '/volt_logo.jpeg'
   },
@@ -30,7 +29,7 @@ function Projects() {
       <h3>projects:</h3>
       <ul>
         {projects.map((project, index) => (
-          <li key={index} onClick={() => window.open(project.url, '_blank')}>
+          <li key={index} onClick={project.url ? () => window.open(project.url, '_blank') : undefined} style={!project.url ? { cursor: 'default' } : undefined}>
             <div className="title" style={{ fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', justifyContent: 'flex-start', flexWrap: 'wrap' }}>
               {project.logo && <img src={project.logo} alt={project.name} style={logoStyle} />}
               <span className="main">
