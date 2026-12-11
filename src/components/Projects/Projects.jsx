@@ -10,7 +10,8 @@ const projects = [
     name: 'suture',
     description: 'crash-proof incident cleanup agent',
     url: 'https://github.com/VinceKLW/suture',
-    hover: 'rotates leaked secrets and finishes the job even after crashes'
+    hover: 'rotates leaked secrets and finishes the job even after crashes',
+    logo: '/suture_logo.svg'
   },
 ]
 
