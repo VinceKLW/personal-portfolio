@@ -7,10 +7,10 @@ const projects = [
     logo: '/cutos_icon.svg'
   },
   {
-    name: 'volt!',
-    description: 'ai-powered file system',
-    hover: 'enable talking to your documents',
-    logo: '/volt_logo.jpeg'
+    name: 'suture',
+    description: 'crash-proof incident cleanup agent',
+    url: 'https://github.com/VinceKLW/suture',
+    hover: 'rotates leaked secrets and finishes the job even after crashes'
   },
 ]
 
