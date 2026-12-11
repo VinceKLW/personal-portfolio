@@ -1,6 +1,14 @@
 const experiences = [
   {
     role: 'Software Engineer',
+    company: 'Wealthsimple',
+    date: 'W27',
+    logo: '/wealthsimple.jpg',
+    description: 'banking',
+    url: 'https://www.wealthsimple.com/'
+  },
+  {
+    role: 'Software Engineer',
     company: 'Shopify',
     date: 'S26 · F26',
     logo: '/shopify.png',
